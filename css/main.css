@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background-color: #f9fafb;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.btn {
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn--primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+.btn--primary:hover {
+  background-color: #1e40af;
+}
+.btn--ghost {
+  background-color: transparent;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+.btn--ghost:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+.btn--success {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+.btn--success:hover {
+  background-color: #16a34a;
+  filter: brightness(90%);
+}
+.btn--danger {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+.btn--danger:hover {
+  background-color: #dc2626;
+  filter: brightness(90%);
+}
+
+/*# sourceMappingURL=main.css.map */
+
+/* after the button */
+p{
+background-color: aqua;
+
+}
+.lasty{
+background-color: hsl(103, 78%, 2%);
+color: aquamarine;
+padding-top: 26px;
+padding-bottom: 12px;
+padding-left: 15px;
+text-align: center;
+
+}

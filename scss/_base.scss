@@ -1,0 +1,92 @@
+
+@use 'variables' as v;
+
+// Universal styling
+* {
+  box-sizing: border-box;
+}
+
+// Body styling
+body {
+  margin: 0;
+  padding: v.$spacing-xl;
+  font-family: Arial, sans-serif;
+  color: v.$text-color;
+  background-color: v.$background-color;
+}
+
+// Main heading
+h1 {
+  text-align: center;
+  margin-bottom: v.$spacing-lg;
+}
+.button-container {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 16px;
+flex-wrap: wrap;
+margin-top: 32px;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  background: v.$white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  h1 {
+    margin-bottom: 8px;
+  }
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid v.$border-color;
+    border-radius: v.$border-radius;
+    font-size: 16px;
+
+    &:focus {
+      outline: 2px solid v.$primary-color;
+      border-color: v.$primary-color;
+    }
+  }
+}
+
+.login-btn {
+  width: 100%;
+}
+
+.login-footer {
+  text-align: center;
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 24px;
+}
+

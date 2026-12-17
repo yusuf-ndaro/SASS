@@ -1,0 +1,92 @@
+
+@use 'variables' as v;
+
+// Button mixin
+@mixin button-style {
+  padding: v.$spacing-sm v.$spacing-lg;
+  border-radius: v.$border-radius;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+// Reusable button component
+.btn {
+  @include button-style;
+
+  display: inline-block;
+  text-decoration: none;
+
+  // Primary button modifier
+  &--primary {
+    background-color: v.$primary-color;
+    color: v.$white;
+
+    &:hover {
+      background-color: v.$secondary-color;
+    }
+  }
+
+  // Ghost button modifier
+  &--ghost {
+    background-color: transparent;
+    color: v.$primary-color;
+    border: 1px solid v.$primary-color;
+
+    &:hover {
+      background-color: v.$primary-color;
+      color: v.$white;
+    }
+  }
+
+  // Success button modifier
+  &--success {
+    background-color: v.$success-color;
+    color: v.$white;
+
+    &:hover {
+      background-color: v.$success-color;
+      filter: brightness(90%);
+    }
+  }
+  // Large button
+  &--large {
+    padding: 16px 32px;
+    font-size: 20px;
+  }
+
+  // Small button
+  &--small {
+    padding: 4px 12px;
+    font-size: 12px;
+  }
+
+  // Danger button modifier
+  &--danger {
+    background-color: v.$danger-color;
+    color: v.$white;
+
+    &:hover {
+      background-color: v.$danger-color;
+      filter: brightness(90%);
+    }
+  }
+}
+@media (max-width: 600px) {
+  .button-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
