@@ -69,18 +69,3 @@ h1 {
 }
 
 /*# sourceMappingURL=main.css.map */
-
-/* after the button */
-p{
-background-color: aqua;
-
-}
-.lasty{
-background-color: hsl(103, 78%, 2%);
-color: aquamarine;
-padding-top: 26px;
-padding-bottom: 12px;
-padding-left: 15px;
-text-align: center;
-
-}
