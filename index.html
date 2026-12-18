@@ -21,15 +21,161 @@
               placeholder="Enter your email"
               required
             />
-            <div class="dashboard" id="dashboard" hidden>
-              <h1>Welcome to Your Portal!</h1>
+           
+<div class="dashboard" id="dashboard" hidden>
 
-              <p id="welcomeMessage"></p>
-              <p id="userRole"></p>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
 
-              <button class="btn btn--danger" id="logoutBtn">Logout</button>
+        <div class="sidebar-brand">
+            <h2>MY<span>PORTAL</span></h2>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="#overview" class="nav-link active">Dashboard</a>
+            <a href="#users" class="nav-link">Users</a>
+            <a href="#reports" class="nav-link">Reports</a>
+            <a href="#settings" class="nav-link">Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="btn btn--danger" id="logoutBtn">
+                Logout
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome to your administration portal.</p>
             </div>
-          </div>
+
+            <div class="profile-info">
+                <div class="profile-avatar">A</div>
+                <div>
+                    <strong id="welcomeMessage">Admin User</strong>
+                    <small id="userRole">Administrator</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD CONTENT -->
+        
+<section class="dashboard-content">
+
+    <!-- DASHBOARD PAGE -->
+    <div class="page-section active" id="overview">
+
+        <div class="welcome-banner">
+            <div>
+                <h2>Welcome back!</h2>
+                <p>Here's what's happening in your portal today.</p>
+            </div>
+            <span class="banner-icon">✦</span>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <p>Total Users</p>
+                <h2>250</h2>
+                <small>Registered accounts</small>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Users</p>
+                <h2>180</h2>
+                <small>Currently active</small>
+            </div>
+
+            <div class="stat-card">
+                <p>Reports</p>
+                <h2>35</h2>
+                <small>Available reports</small>
+            </div>
+
+            <div class="stat-card">
+                <p>Notifications</p>
+                <h2>12</h2>
+                <small>Unread notifications</small>
+            </div>
+        </div>
+
+        <div class="activity-card">
+            <h3>Recent Activity</h3>
+            <div class="activity-item">
+                <span>New user registered</span>
+                <small>Today</small>
+            </div>
+            <div class="activity-item">
+                <span>Monthly report generated</span>
+                <small>Yesterday</small>
+            </div>
+            <div class="activity-item">
+                <span>Portal settings updated</span>
+                <small>2 days ago</small>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- USERS PAGE -->
+    <div class="page-section" id="users">
+        <h2>User Management</h2>
+        <p>Manage registered portal users.</p>
+
+        <div class="activity-card">
+            <h3>Registered Users</h3>
+            <div class="activity-item">
+                <span>Admin User</span>
+                <small>Administrator</small>
+            </div>
+            <div class="activity-item">
+                <span>Student User</span>
+                <small>Student</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- REPORTS PAGE -->
+    <div class="page-section" id="reports">
+        <h2>Reports</h2>
+        <p>View your portal reports and statistics.</p>
+
+        <div class="activity-card">
+            <h3>Available Reports</h3>
+            <div class="activity-item">
+                <span>User Registration Report</span>
+                <small>Available</small>
+            </div>
+            <div class="activity-item">
+                <span>Activity Report</span>
+                <small>Available</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- SETTINGS PAGE -->
+    <div class="page-section" id="settings">
+        <h2>Portal Settings</h2>
+        <p>Manage your account preferences.</p>
+
+        <div class="activity-card">
+            <h3>Account Information</h3>
+            <p>Portal configuration and preferences.</p>
+        </div>
+    </div>
+
+</section>
+
+
 
           <div class="form-group">
             <label for="password">Password</label>

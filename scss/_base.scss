@@ -90,3 +90,361 @@ margin-top: 32px;
   margin-top: 24px;
 }
 
+// ===================================
+// MODERN PORTAL LOGIN DESIGN
+// ===================================
+
+body {
+  padding: 0;
+  min-height: 100vh;
+  background: #eef2f8;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+
+  background:
+    radial-gradient(circle at top left, #dbeafe, transparent 40%),
+    linear-gradient(135deg, #eff6ff, #f8fafc);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.12);
+  }
+
+  h1 {
+    color: #1e3a8a;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+}
+
+.login-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+
+  label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  input {
+    width: 100%;
+    padding: 14px 16px;
+    margin-top: 8px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+
+    background: #f8fafc;
+    color: #1e293b;
+
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: #2563eb;
+      background: #ffffff;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+  }
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+}
+
+.login-footer {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+// ===================================
+// DASHBOARD DESIGN
+// ===================================
+
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #172554;
+  color: white;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-brand {
+  margin-bottom: 45px;
+
+  h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: white;
+
+    span {
+      color: #60a5fa;
+    }
+  }
+}
+
+.menu-heading {
+  font-size: 11px;
+  color: #94a3b8;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .nav-link {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+
+    &:hover,
+    &.active {
+      background: #2563eb;
+      color: white;
+    }
+  }
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+
+  button {
+    width: 100%;
+  }
+}
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  background: white;
+  padding: 22px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #e2e8f0;
+
+  h2 {
+    margin: 0 0 5px;
+    font-size: 22px;
+  }
+
+  p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+  }
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  strong,
+  small {
+    display: block;
+  }
+
+  small {
+    color: #64748b;
+    margin-top: 4px;
+  }
+}
+
+.profile-avatar {
+  width: 42px;
+  height: 42px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.dashboard-content {
+  padding: 30px 35px;
+}
+
+.welcome-banner {
+  background: linear-gradient(120deg, #1d4ed8, #2563eb);
+  color: white;
+  padding: 28px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+
+  h2 {
+    margin: 0 0 8px;
+  }
+
+  p {
+    margin: 0;
+    color: #dbeafe;
+  }
+}
+
+.banner-icon {
+  font-size: 45px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.stat-card,
+.activity-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.stat-card {
+  p {
+    color: #64748b;
+    font-size: 13px;
+  }
+
+  h2 {
+    font-size: 29px;
+    margin: 12px 0;
+    color: #1d4ed8;
+  }
+
+  small {
+    color: #94a3b8;
+  }
+}
+
+.activity-card {
+  h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+}
+
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e2e8f0;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  small {
+    color: #94a3b8;
+  }
+}
+
+// RESPONSIVE DASHBOARD
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 20px;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar-bottom {
+    margin-top: 20px;
+  }
+
+  .topbar {
+    padding: 20px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-content {
+    padding: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.page-section {
+  display: none;
+
+  &.active {
+    display: block;
+  }
+}
